@@ -1,0 +1,75 @@
+name: Signaler un bug
+description: Signaler un comportement incorrect ou une régression.
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de ne publier aucune clé API ni donnée personnelle. Pour une donnée incendie incorrecte, indiquez aussi la source et l’heure observée.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Que s’est-il passé et quel résultat attendiez-vous ?
+      placeholder: Décrivez le problème de façon reproductible.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Étapes de reproduction
+      placeholder: |
+        1. Ouvrir…
+        2. Sélectionner…
+        3. Observer…
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: URL partageable
+      description: Collez l’URL Igniscope si elle ne contient aucune information sensible.
+
+  - type: dropdown
+    id: viewport
+    attributes:
+      label: Type d’écran
+      options:
+        - Mobile
+        - Tablette
+        - Ordinateur
+        - Autre
+    validations:
+      required: true
+
+  - type: input
+    id: browser
+    attributes:
+      label: Navigateur et version
+      placeholder: Firefox 128, Chrome 126…
+    validations:
+      required: true
+
+  - type: dropdown
+    id: data_mode
+    attributes:
+      label: Mode de données affiché
+      options:
+        - Données à jour
+        - Source retardée
+        - Source indisponible
+        - Mode démonstration
+        - Je ne sais pas
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Informations complémentaires
+      description: Capture d’écran, message de console ou lien vers une source publique.

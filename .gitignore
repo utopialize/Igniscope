@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.netlify/
+.env
+.env.*
+!.env.example
+*.local
+coverage/
+playwright-report/
+test-results/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+npm-debug.log*
+.idea/
+.vscode/

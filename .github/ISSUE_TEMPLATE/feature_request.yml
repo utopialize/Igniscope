@@ -1,0 +1,43 @@
+name: Proposer une amélioration
+description: Proposer une fonctionnalité ou une amélioration UX, données ou accessibilité.
+title: "[Idée] "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Besoin utilisateur
+      description: Quel problème concret cette proposition résout-elle ?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposition
+      description: Décrivez le comportement souhaité sans imposer nécessairement l’implémentation.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Domaine concerné
+      options:
+        - Carte
+        - Données et sources
+        - Timeline
+        - Mobile
+        - Accessibilité
+        - Performance
+        - Documentation
+        - Autre
+    validations:
+      required: true
+
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources ou références
+      description: Pour une nouvelle donnée, indiquez le producteur, la licence et la fréquence de mise à jour.
