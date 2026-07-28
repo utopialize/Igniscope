@@ -38,7 +38,7 @@ jobs:
         run: npm run check
 
       - name: Conserver le build
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: igniscope-dist
           path: dist
